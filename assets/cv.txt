@@ -1,0 +1,21 @@
+YOUR NAME
+Frontend Developer
+
+Email: you@email.com
+Phone: +1 000 000 0000
+LinkedIn: https://linkedin.com/in/yourname
+Location: City, Country
+
+SUMMARY
+Clean, modern UI-focused developer who builds responsive web experiences with smooth animations and strong attention to detail.
+
+SKILLS
+- HTML, CSS, JavaScript
+- Responsive Design, UI/UX, Accessibility
+
+PROJECTS
+- SoftUI Portfolio — single-page modern portfolio with scroll reveal and smooth interactions
+- Product Landing — marketing page with clean sections and mobile-first layout
+
+EDUCATION
+- B.Sc. Computer Science — Your University (Graduation: 2026)

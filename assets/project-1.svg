@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c6cff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#53d6ff" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" rx="28" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.16)" stroke-width="4"/>
+  <rect x="50" y="60" width="800" height="64" rx="20" fill="rgba(255,255,255,0.06)"/>
+  <circle cx="92" cy="92" r="10" fill="rgba(255,255,255,0.35)"/>
+  <circle cx="124" cy="92" r="10" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="156" cy="92" r="10" fill="rgba(255,255,255,0.18)"/>
+  <rect x="50" y="150" width="520" height="320" rx="24" fill="url(#g)" opacity="0.35"/>
+  <rect x="590" y="150" width="260" height="140" rx="24" fill="rgba(255,255,255,0.06)"/>
+  <rect x="590" y="310" width="260" height="160" rx="24" fill="rgba(255,255,255,0.06)"/>
+  <text x="70" y="520" font-family="Inter, Arial, sans-serif" font-size="28" fill="rgba(255,255,255,0.78)">
+    Project Preview
+  </text>
+</svg>

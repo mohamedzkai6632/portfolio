@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio website — projects, skills, services, and contact."
+    />
+    <title> Mohamed Zaki </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader" id="loader" aria-label="Loading">
+      <div class="loader__card">
+        <div class="loader__logo" aria-hidden="true">
+          <span class="loader__dot"></span>
+          <span class="loader__dot loader__dot--2"></span>
+          <span class="loader__dot loader__dot--3"></span>
+        </div>
+        <div class="loader__text">Loading portfolio…</div>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Go to Home">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__text">YourName</span>
+        </a>
+
+        <!-- Theme toggle -->
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme">
+          <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+            <i class="fa-solid fa-sun"></i>
+          </span>
+          <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+            <i class="fa-solid fa-moon"></i>
+          </span>
+          <span class="theme-toggle__thumb" aria-hidden="true"></span>
+        </button>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span class="nav-toggle__icon" aria-hidden="true"></span>
+          <span class="sr-only">Open navigation</span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link is-active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#feedback">Feedback</a>
+          <a class="nav-link" href="#services">Services</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Home -->
+      <section id="home" class="section hero">
+        <div class="container hero__grid">
+          <div class="hero__left reveal" data-reveal="slide">
+            <p class="eyebrow">Hi, I’m</p>
+            <h1 class="headline">
+              <span class="headline__name shimmer">Mohamed Zaki</span>
+              <span class="headline__role">Mechatronics Engineering Student | Robotics Engineer in Progress</span>
+            </h1>
+           
+            <p class="subhead">
+             Mechatronics Systems Architect | HR GDG On-Campus Zagazig | Aspire Leaders Program Fellow | Specializing in Robotics & Embedded Systems | Engineering Intelligent Autonomy to Drive Industrial Efficiency | Designing High-Performance Hardware Solutions from Concept to Market-Ready Prototype
+
+            <div class="cta-row">
+              <a class="btn btn--primary btn--glow" href="https://drive.google.com/drive/folders/1_UmsRUZopWud1uCOJUxMVerOYUFixfo7" download>
+                Download CV
+              </a>
+              <a class="btn btn--ghost btn--glow" href="#projects">View Projects</a>
+            </div>
+
+            <div class="social-row" aria-label="Social links">
+              <a class="social" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a class="social" href=https://www.linkedin.com/in/mohamed-zaki-a59850364?utm_source=share_via&utm_content=profile&utm_medium=member_android target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+              </a>
+              <a class="social" href="mailto:mzakiabdelaziz@gmail.com" aria-label="Email">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </a>
+              <a class="social" href="tel:+201557490066" aria-label="Phone">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="hero__stats">
+              <div class="stat">
+                <div class="stat__num">2+</div>
+                <div class="stat__label">Projects</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num">0+</div>
+                <div class="stat__label">Years Learning</div>
+              </div>
+              <div class="stat">
+                <div class="stat__num">100%</div>
+                <div class="stat__label">Curiosity</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__right reveal" data-reveal="scale" aria-label="Profile image">
+            <div class="profile-wrap">
+              <div class="hero-particles" id="hero-particles" aria-hidden="true"></div>
+
+              <div class="profile-orb" aria-hidden="true"></div>
+              <div class="profile-ring" aria-hidden="true"></div>
+
+              <div class="profile-avatar" aria-label="Profile photo">
+                <img
+                  class="profile-img"
+                  src="img/image.png"
+                  alt="Profile portrait illustration"
+                  loading="eager"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">About</h2>
+            <p class="section__kicker">A short story, in seven lines.</p>
+          </div>
+
+          <div class="grid grid--2 about-grid">
+            <div class="card reveal">
+              <p class="story">
+               
+                Hi, I’m Mohamed. I am a Mechatronics Systems <br> Architect driven by a mission to engineer intelligent <br> autonomy and design high-performance hardware <br> that drives industrial efficiency. My expertise lies in <br> integrating robotics and embedded systems, where I <br> transform complex theoretical concepts into <br> functional, market-ready prototypes. By utilizing <br> advanced tools like MATLAB Simulink and <br> SolidWorks, I ensure precision and  deliver <br>  value-driven engineering solutions. <br>
+
+<br>
+                Beyond the technical scope, I cultivate organizational <br> excellence through strategic leadership. As an HR <br> GDG On-Campus Zagazig, I coordinate performance <br> tracking and manage task workflows to maximize <br> team productivity. My professional mindset is further <br> strengthened through world-class programs; I have <br> developed my business and digital acumen via the <br> McKinsey Forward program and refined my <br> leadership approach as an Aspire Leaders Program Fellow. <br>
+                <br>
+I thrive at the intersection of technical innovation and <br> human capital. Whether I am architecting complex <br> robotic systems or facilitating growth within tech <br> communities, I am committed to initiating projects <br> that bridge the gap between ambitious ideas and impactful reality. <br>
+              </p>
+            </div>
+
+            <div class="card reveal about-timeline" aria-label="Mini timeline">
+              <div class="mini-timeline">
+                <div class="mini-timeline__item">
+                  <div class="mini-timeline__dot"></div>
+                  <div>
+                    <div class="mini-timeline__title">Innovation</div>
+                    <div class="muted">Engineered with a focus on intelligent hardware and robotics.</div>
+                  </div>
+                </div>
+                <div class="mini-timeline__item">
+                  <div class="mini-timeline__dot"></div>
+                  <div>
+                    <div class="mini-timeline__title">System Architecture</div>
+                    <div class="muted">Prioritizing robust design, functional value, and system reliability.</div>
+                  </div>
+                </div>
+                <div class="mini-timeline__item">
+                  <div class="mini-timeline__dot"></div>
+                  <div>
+                    <div class="mini-timeline__title">Real-World Impact</div>
+                    <div class="muted">Developing automated solutions that solve complex technical challenges.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Education</h2>
+            <p class="section__kicker">Timeline + achievements.</p>
+          </div>
+
+          <div class="edu-timeline">
+            <article class="edu-item card reveal">
+              <div class="edu-item__line" aria-hidden="true"></div>
+              <div class="edu-item__head">
+                <span class="pill"><i class="fa-solid fa-graduation-cap"></i>&nbsp;College</span>
+                <span class="muted">2024 — 2029</span>
+              </div>
+              <h3 class="card__title">College of Engineering / Zagazig National University</h3>
+              <p class="muted">Major: Mechatronics Major • GPA/Grade: 3.4 / 4.0</p>
+              <ul class="list">
+                <li>Core Coursework: Gained a solid foundation in Stress Analysis, Electrical Machines, and Thermodynamics.</li>
+                <li>Engineering Systems: Developing expertise in Embedded Systems, MATLAB/Simulink, and mechanical design via SolidWorks.</li>
+                <li>Practical Skills: Proficient in Classic Control circuits and industrial manufacturing processes through hands-on training.</li>
+              </ul>
+            </article>
+
+            <article class="edu-item card reveal">
+              <div class="edu-item__line" aria-hidden="true"></div>
+              <div class="edu-item__head">
+                <span class="pill"><i class="fa-solid fa-award"></i>&nbsp;Certification</span>
+                <span class="muted">2025</span>
+              </div>
+             
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Experience</h2>
+            <p class="section__kicker">Projects & practical work.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline__item card reveal">
+              <div class="timeline__top">
+                <h3 class="card__title">Human Resources Member
+GDG On-Campus Zagazig • Flutter Team</h3>
+                <span class="muted">Leadership • Recruitment • Time Management • Problem Solving • Communication • Notion • Microsoft Excel</span>
+              </div>
+              <br>
+              <p class="muted">
+                Monitored team performance and followed up on assigned tasks to ensure a consistent workflow.
+                Evaluated member commitment and progress while maintaining team discipline and productivity.
+                Contributed to the overall efficiency of the Flutter team through regular tracking and constructive feedback.
+              </p>
+            </article>
+
+            <article class="timeline__item card reveal">
+              <div class="timeline__top">
+                <h3 class="card__title">Manufacturing Engineer Trainee • Developed Refrigeration & Air Conditioning Industries Equipment Co. (DRIC)</h3>
+                <span class="muted">Manufacturing Processes • Industrial Equipment • Refrigeration Systems • HVAC Design • Production Workflow • Quality Control</span>
+              </div>
+              <br>
+              <p class="muted">
+                • Gained comprehensive knowledge of production stages for refrigeration and air conditioning equipment.
+• Observed advanced manufacturing processes and the assembly of industrial HVAC systems.
+• Explored technical design specifications and quality standards within the factory production lines.
+• Analyzed industrial workflows and the integration of mechanical and electrical components in manufacturing.
+              </p>
+            </article>
+
+            <article class="timeline__item card reveal">
+              <div class="timeline__top">
+                <h3 class="card__title">Electrical Classic Control Trainee • SkillHub & Arab Center for Training</h3>
+                <span class="muted">Classic Control • Motor Protection • ATS Systems • EKTS • Cade Simu • Sensors • Troubleshooting</span>
+              </div>
+              <br>
+              <p class="muted">
+                Studied the fundamentals of electrical power and automatic control systems through theoretical and hands-on practice.
+Mastered control panel components, motor selection, and protection devices including contactors, overloads, and breakers.
+Designed and implemented power and control circuits such as Start/Stop, sequential, interlocks, and Forward/Reverse (DOL, Star-Delta).
+Implemented practical applications of timers, relays, limit switches, proximity sensors, and Automatic Transfer Switch (ATS) circuits.
+Practiced circuit design and advanced concepts using EKTS simulation software to enhance theoretical understanding.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Skills</h2>
+            <p class="section__kicker">Tools I enjoy working with.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <!-- Skill cards with animated progress -->
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">MATLAB</h3>
+              <p class="muted">Numerical computing and programming for algorithm development and data analysis.</p>
+              <div class="bar" role="progressbar" aria-label="HTML proficiency" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="95"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">MATLAB Simulink</h3>
+              <p class="muted">Model-based design and multi-domain simulation for dynamic mechatronics systems.</p>
+              <div class="bar" role="progressbar" aria-label="CSS proficiency" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="92"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Python</h3>
+              <p class="muted">Developing robust scripts for automation, data processing, and hardware-software integration.</p>
+              <div class="bar" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="88"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Classic Control</h3>
+              <p class="muted">Designing and implementing automated industrial power circuits and motor protection systems.</p>
+              <div class="bar" role="progressbar" aria-label="Bootstrap proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="82"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">SolidWorks (Multi-Domain Design)
+Integrated 3D modeling, mold design, and electrical systems schematics.</h3>
+              <p class="muted">xDesign: Advanced cloud-based 3D modeling and modern product development workflows.
+xMold: Precision mold design principles with deep focus on manufacturing and production efficiency.
+Electrical Design: Integrated electrical schematics and automated workflows within mechanical assemblies.</p>
+              <div class="bar" role="progressbar" aria-label="PHP proficiency" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="75"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Collaborative Innovation</h3>
+              <p class="muted">Managing engineering projects and cloud-based social collaboration within the 3DEXPERIENCE platform.</p>
+              <div class="bar" role="progressbar" aria-label="MySQL proficiency" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="78"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">C Programming</h3>
+              <p class="muted">Developing low-level software for embedded systems and hardware-software interfacing.</p>
+              <div class="bar" role="progressbar" aria-label="Python proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="80"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Microsoft Office</h3>
+              <p class="muted">Streamlining engineering documentation, data analysis, and professional technical reporting.</p>
+              <div class="bar" role="progressbar" aria-label="Git proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="85"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Professional Soft Skills</h3>
+              <p class="muted">Leveraging critical thinking and strategic decision-making to solve complex engineering challenges and lead effective team collaborations.</p>
+              <div class="bar" role="progressbar" aria-label="GitHub proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="86"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">English Proficiency (B1)</h3>
+              <p class="muted">Communicating effectively in professional environments and comprehending technical documentation with clarity.</p>
+              <div class="bar" role="progressbar" aria-label="React.js proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="88"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">AI Tools</h3>
+              <p class="muted">Leveraging generative AI to accelerate engineering workflows, code optimization, and technical documentation.</p>
+              <div class="bar" role="progressbar" aria-label="Bootstrap proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="85"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Presentation Skills</h3>
+              <p class="muted">Communicating complex engineering concepts and technical solutions through clear and impactful visual storytelling.</p>
+              <div class="bar" role="progressbar" aria-label="Git and GitHub proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="90"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Problem Solving</h3>
+              <p class="muted">Applying systematic engineering methodologies to diagnose technical issues and develop innovative, value-driven solutions.</p>
+              <div class="bar" role="progressbar" aria-label="Problem solving proficiency" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="92"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">System Analysis & Architecture</h3>
+              <p class="muted">Synthesizing complex engineering concepts into high-performance hardware architectures driven by industrial efficiency and market value.</p>
+              <div class="bar" role="progressbar" aria-label="UI and UX design proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="84"></span>
+              </div>
+            </article>
+            <article class="card skill reveal" data-reveal="fade">
+              <h3 class="card__title">Freelancing & Digital Services</h3>
+              <p class="muted">Delivering high-quality engineering and technical services with a focus on client satisfaction and efficient project management.</p>
+              <div class="bar" role="progressbar" aria-label="Database management proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <span class="bar__fill" data-progress="80"></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Projects</h2>
+            <p class="section__kicker">A few things I’ve built.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card project reveal">
+              <img
+                class="project__img"
+                src="./assets/project-1.svg"
+                alt="Project preview illustration"
+                loading="lazy"
+              />
+              <h3 class="card__title">SoftUI Portfolio</h3>
+              <p class="muted">Tools: HTML, CSS, JavaScript</p>
+              <p class="muted">A premium portfolio with glass UI, scroll reveal, and smooth micro-interactions.</p>
+              <div class="btn-row">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/" target="_blank" rel="noreferrer">
+                  <i class="fa-brands fa-github"></i>&nbsp;GitHub
+                </a>
+                <a class="btn btn--primary btn--sm" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>&nbsp;Live Demo
+                </a>
+              </div>
+            </article>
+
+            <article class="card project reveal">
+              <img
+                class="project__img"
+                src="./assets/project-2.svg"
+                alt="Project preview illustration"
+                loading="lazy"
+              />
+              <h3 class="card__title">Product Landing</h3>
+              <p class="muted">Tools: Responsive UI, Animations</p>
+              <p class="muted">Conversion-focused landing page with modern sections and hover polish.</p>
+              <div class="btn-row">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/" target="_blank" rel="noreferrer">
+                  <i class="fa-brands fa-github"></i>&nbsp;GitHub
+                </a>
+                <a class="btn btn--primary btn--sm" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>&nbsp;Live Demo
+                </a>
+              </div>
+            </article>
+
+            <article class="card project reveal">
+              <img
+                class="project__img"
+                src="./assets/project-3.svg"
+                alt="Project preview illustration"
+                loading="lazy"
+              />
+              <h3 class="card__title">Mini Dashboard</h3>
+              <p class="muted">Tools: JavaScript, UI Components</p>
+              <p class="muted">Interactive dashboard UI with smooth states, filters, and clean layout.</p>
+              <div class="btn-row">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/" target="_blank" rel="noreferrer">
+                  <i class="fa-brands fa-github"></i>&nbsp;GitHub
+                </a>
+                <a class="btn btn--primary btn--sm" href="#" target="_blank" rel="noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>&nbsp;Live Demo
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feedback -->
+      <section id="feedback" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Feedback</h2>
+            <p class="section__kicker"></p>
+          </div>
+
+          <div class="testimonial reveal">
+            <div class="testimonial__viewport" aria-label="Testimonials slider">
+              <div class="testimonial__track" id="testimonial-track">
+                <article class="card review testimonial__slide">
+                  <div class="review__top">
+                    <img class="avatar" src="./assets/feedback-1.svg" alt="Client avatar" loading="lazy" />
+                    <div>
+                      <div class="card__title"></div>
+                      <div class="stars" aria-label="Rating: 5 out of 5"></div>
+                    </div>
+                  </div>
+                  <p class="muted">
+                    
+                  </p>
+                </article>
+
+                <article class="card review testimonial__slide">
+                  <div class="review__top">
+                    <img class="avatar" src="./assets/feedback-2.svg" alt="Client avatar" loading="lazy" />
+                    <div>
+                      <div class="card__title"></div>
+                      <div class="stars" aria-label="Rating: 5 out of 5"></div>
+                    </div>
+                  </div>
+                  <p class="muted">
+                   
+                  </p>
+                </article>
+
+                <article class="card review testimonial__slide">
+                  <div class="review__top">
+                    <img class="avatar" src="./assets/feedback-3.svg" alt="Client avatar" loading="lazy" />
+                    <div>
+                      <div class="card__title"></div>
+                      <div class="stars" aria-label="Rating: 4.5 out of 5">★★★★☆</div>
+                    </div>
+                  </div>
+                  <p class="muted">
+                    
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <div class="testimonial__dots" id="testimonial-dots" aria-label="Slider dots">
+              <button class="dot is-active" type="button" aria-label="Go to testimonial 1"></button>
+              <button class="dot" type="button" aria-label="Go to testimonial 2"></button>
+              <button class="dot" type="button" aria-label="Go to testimonial 3"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Services</h2>
+            <p class="section__kicker">How I can help.</p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card service reveal">
+              <div class="service__icon"><i class="fa-solid fa-code"></i></div>
+              <h3 class="card__title"></h3>
+              <p class="muted"></p>
+            </article>
+            <article class="card service reveal">
+              <div class="service__icon"><i class="fa-solid fa-pen-nib"></i></div>
+              <h3 class="card__title"></h3>
+              <p class="muted"></p>
+            </article>
+            <article class="card service reveal">
+              <div class="service__icon"><i class="fa-solid fa-database"></i></div>
+              <h3 class="card__title"></h3>
+              <p class="muted"></p>
+            </article>
+            <article class="card service reveal">
+              <div class="service__icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
+              <h3 class="card__title"></h3>
+              <p class="muted"></p>
+            </article>
+            <article class="card service reveal">
+              <div class="service__icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+              <h3 class="card__title"></h3>
+              <p class="muted"></p>
+            </article>
+            <article class="card service reveal">
+              <div class="service__icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <h3 class="card__title"></h3>
+              <p class="muted"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section section--alt">
+        <div class="container">
+          <div class="section__head reveal">
+            <h2 class="section__title">Contact</h2>
+            <p class="section__kicker">Let’s build something clean.</p>
+          </div>
+
+          <div class="grid grid--2">
+            <div class="card reveal">
+              <h3 class="card__title">Details</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-list__label">Phone</span>
+                  <a class="link" href="tel:+201063902894>+1 000 000 0000</a>
+                </li>
+                <li>
+                  <span class="contact-list__label"></span>
+                  <a class="link" href="mailto:">+201063902894</a>
+                </li>
+                <li>
+                  <li>
+                  <span class="contact-list__label">Email</span>
+                  <a class="link" href=mzakiabdelaziz@gmail.com></a>
+                </li>
+                <li>
+                  <span class="contact-list__label"></span>
+                  <a class="link" href="mailto:">mzakiabdelaziz@gmail.com</a>
+                </li>
+                <li>
+                  <span class="contact-list__label">LinkedIn</span>
+                  <a
+                    class="link"
+                    href="https://www.linkedin.com/in/mohamed-zaki-a59850364?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                   https://www.linkedin.com/in/mohamed-zaki-a59850364?utm_source=share_via&utm_content=profile&utm_medium=member_android
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-list__label">Address</span>
+                  <span class="muted">Al Sharqia, Egypt</span>
+                </li>
+              </ul>
+            </div>
+
+            <form class="card reveal contact-form" id="contact-form">
+              <h3 class="card__title">Quick message</h3>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@email.com"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me about your idea..."
+                  required
+                ></textarea>
+              </div>
+              <button class="btn btn--primary" type="submit">Send</button>
+              <p class="form-note muted" id="form-note" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#home" aria-label="Go to Home">
+            <span class="brand__dot" aria-hidden="true"></span>
+            <span class="brand__text">YourName</span>
+          </a>
+          <p class="muted footer__blurb">
+            Premium, responsive web experiences with clean UI and smooth motion.
+          </p>
+        </div>
+
+R        <div class="footer__links">
+          <div class="footer__title">Quick links</div>
+          <a class="footer__link" href="#about">About</a>
+          <a class="footer__link" href="#skills">Skills</a>
+          <a class="footer__link" href="#projects">Projects</a>
+          <a class="footer__link" href="#contact">Contact</a>
+        </div>
+
+        <div class="footer__social">
+          <div class="footer__title">Social</div>
+          <div class="footer__socialRow">
+            <a class="social" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a class="social" href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+            <a class="social" href="mailto:you@email.com" aria-label="Email">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <span class="muted">© <span id="year"></span> Your Name. All rights reserved.</span>
+        <a class="footer__link" href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+R
+    <script src="./script.js"></script>
+  </body>
+</html>
